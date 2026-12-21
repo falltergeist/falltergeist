@@ -1,10 +1,8 @@
-// Project includes
+// Related header
 #include "../Graphics/SdlWindow.h"
+
+// Falltergeist includes
 #include "../Graphics/SdlDisplay.h"
-
-// Third-party includes
-
-// stdlib
 
 namespace Falltergeist {
     namespace Graphics {

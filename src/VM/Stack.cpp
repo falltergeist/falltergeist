@@ -1,12 +1,12 @@
-// Project includes
-#include "../Exception.h"
+// Related header
 #include "../VM/Stack.h"
-#include "../VM/StackValue.h"
 
-// Third-party includes
-
-// stdlib
+// C++ standard includes
 #include <string>
+
+// Falltergeist includes
+#include "../Exception.h"
+#include "../VM/StackValue.h"
 
 namespace Falltergeist
 {

@@ -1,14 +1,15 @@
-// Project includes
-#include "../Ini/File.h"
-#include "../Logger.h"
+// Related header
+#include "../Ini/Parser.h"
 
-// Third-party includes
-
-// stdlib
-#include <cmath>
+// C++ standard includes
 #include <algorithm>
+#include <cmath>
 #include <functional>
 #include <sstream>
+
+// Falltergeist includes
+#include "../Ini/File.h"
+#include "../Logger.h"
 
 namespace Falltergeist
 {

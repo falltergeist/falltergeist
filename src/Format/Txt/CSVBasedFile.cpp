@@ -1,11 +1,9 @@
-// Project includes
-#include "../Dat/Stream.h"
+// Related header
 #include "../Txt/CSVBasedFile.h"
+
+// Falltergeist includes
+#include "../Dat/Stream.h"
 #include "../Txt/CSVParser.h"
-
-// Third-party includes
-
-// stdlib
 
 namespace Falltergeist
 {

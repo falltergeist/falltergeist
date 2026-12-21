@@ -1,9 +1,5 @@
-// Project includes
+// Related header
 #include "../Mve/Chunk.h"
-
-// Third-party includes
-
-// stdlib
 
 namespace Falltergeist
 {

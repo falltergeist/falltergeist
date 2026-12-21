@@ -1,4 +1,11 @@
-// Project includes
+// Related header
+#include "../UI/InventoryItem.h"
+
+// C++ standard includes
+#include <cmath>
+#include <memory>
+
+// Falltergeist includes
 #include "../Audio/Mixer.h"
 #include "../Event/Event.h"
 #include "../Event/Mouse.h"
@@ -8,14 +15,7 @@
 #include "../Graphics/Rect.h"
 #include "../Graphics/Renderer.h"
 #include "../Input/Mouse.h"
-#include "../UI/InventoryItem.h"
 #include "../UI/ItemsList.h"
-
-// Third-party includes
-
-// stdlib
-#include <memory>
-#include <cmath>
 
 namespace Falltergeist
 {
@@ -94,7 +94,7 @@ namespace Falltergeist
 
                     newWidth = static_cast<unsigned int>(static_cast<double>(inventoryUi->size().width()) * static_cast<double>(heightRatio));
 
-                    if (newWidth <= _defaultSize.width()) {
+                    if (newWidth <= static_cast<unsigned int>(_defaultSize.width())) {
                         texSize = Size(newWidth, _defaultSize.height());
                         inventoryUi->setPosition(position() + (this->size() - texSize) / 2);
 

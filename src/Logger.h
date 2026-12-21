@@ -1,15 +1,13 @@
 #pragma once
 
-// Project includes
-#include "Graphics/Size.h"
-#include "Graphics/Point.h"
-#include "ILogger.h"
-
-// Third-party includes
-
-// stdlib
+// C++ standard includes
 #include <iosfwd>
 #include <iostream>
+
+// Falltergeist includes
+#include "Graphics/Point.h"
+#include "Graphics/Size.h"
+#include "ILogger.h"
 
 namespace Falltergeist
 {

@@ -1,11 +1,7 @@
 #pragma once
 
-// Project includes
+// Falltergeist includes
 #include "../UI/Base.h"
-
-// Third-party includes
-
-// stdlib
 
 namespace Falltergeist::UI {
     class ScrollHitBox final : public UI::Base {

@@ -1,7 +1,8 @@
-// Project includes
+// Related header
 #include "../State/GameMenu.h"
+
+// Falltergeist includes
 #include "../Audio/Mixer.h"
-#include "../functions.h"
 #include "../Game/Game.h"
 #include "../Graphics/Color.h"
 #include "../Graphics/Renderer.h"
@@ -17,10 +18,7 @@
 #include "../UI/ImageButton.h"
 #include "../UI/PlayerPanel.h"
 #include "../UI/TextArea.h"
-
-// Third-party includes
-
-// stdlib
+#include "../functions.h"
 
 namespace Falltergeist
 {

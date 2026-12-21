@@ -1,15 +1,13 @@
-// Project includes
+// Related header
 #include "../../VM/Handler/Opcode811CHandler.h"
+
+// Falltergeist includes
 #include "../../Game/Game.h"
 #include "../../Game/Object.h"
 #include "../../State/CritterDialog.h"
 #include "../../State/CritterDialogReview.h"
 #include "../../State/CritterInteract.h"
 #include "../../VM/Script.h"
-
-// Third-party includes
-
-// stdlib
 
 namespace Falltergeist
 {

@@ -1,13 +1,11 @@
-﻿#pragma once
+#pragma once
 
-// Project includes
-#include "../Frm/Frame.h"
-
-// Third-party includes
-
-// stdlib
+// C++ standard includes
 #include <cstdint>
 #include <vector>
+
+// Falltergeist includes
+#include "../Frm/Frame.h"
 
 namespace Falltergeist
 {

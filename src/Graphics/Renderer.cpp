@@ -1,4 +1,16 @@
-﻿// Project includes
+// Related header
+#include "../Graphics/Renderer.h"
+
+// C++ standard includes
+#include <cmath>
+#include <memory>
+
+// Third party includes
+#include <SDL_image.h>
+#define GLM_FORCE_RADIANS
+#include <glm/gtc/matrix_transform.hpp>
+
+// Falltergeist includes
 #include "../Base/Buffer.h"
 #include "../CrossPlatform.h"
 #include "../Event/State.h"
@@ -8,7 +20,6 @@
 #include "../Graphics/IRendererConfig.h"
 #include "../Graphics/IndexBuffer.h"
 #include "../Graphics/Point.h"
-#include "../Graphics/Renderer.h"
 #include "../Graphics/SdlWindow.h"
 #include "../Graphics/Shader.h"
 #include "../Graphics/Texture.h"
@@ -18,15 +29,6 @@
 #include "../ResourceManager.h"
 #include "../Settings.h"
 #include "../State/State.h"
-
-// Third-party includes
-#include <SDL_image.h>
-#define GLM_FORCE_RADIANS
-#include <glm/gtc/matrix_transform.hpp>
-
-// stdlib
-#include <cmath>
-#include <memory>
 
 namespace Falltergeist {
     namespace Graphics {

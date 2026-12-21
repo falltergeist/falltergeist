@@ -1,12 +1,10 @@
-// Project includes
+// Related header
+#include "../../Format/Dat/File.h"
+
+// Falltergeist includes
 #include "../../Exception.h"
 #include "../../Format/Txt/MapsFile.h"
 #include "../../Format/Txt/WorldmapFile.h"
-#include "../../Format/Dat/File.h"
-
-// Third-party includes
-
-// stdlib
 
 namespace Falltergeist
 {

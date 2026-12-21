@@ -1,16 +1,14 @@
 #pragma once
 
-// Project includes
-
-// Third-party includes
-#include <glm/glm.hpp>
-#include <GL/glew.h>
-#include <SDL.h>
-
-// stdlib
+// C++ standard includes
 #include <map>
 #include <string>
 #include <vector>
+
+// Third party includes
+#include <GL/glew.h>
+#include <SDL.h>
+#include <glm/glm.hpp>
 
 namespace Falltergeist
 {

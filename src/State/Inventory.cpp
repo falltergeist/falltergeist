@@ -1,8 +1,12 @@
-// Project includes
+// Related header
 #include "../State/Inventory.h"
+
+// C++ standard includes
+#include <sstream>
+
+// Falltergeist includes
 #include "../Event/Event.h"
 #include "../Event/Mouse.h"
-#include "../functions.h"
 #include "../Game/ArmorItemObject.h"
 #include "../Game/CritterObject.h"
 #include "../Game/DudeObject.h"
@@ -16,10 +20,10 @@
 #include "../Input/Mouse.h"
 #include "../Logger.h"
 #include "../ResourceManager.h"
-#include "../State/State.h"
 #include "../State/GameMenu.h"
 #include "../State/InventoryDragItem.h"
 #include "../State/Location.h"
+#include "../State/State.h"
 #include "../UI/Animation.h"
 #include "../UI/Factory/ImageButtonFactory.h"
 #include "../UI/Image.h"
@@ -30,11 +34,7 @@
 #include "../UI/PlayerPanel.h"
 #include "../UI/Rectangle.h"
 #include "../UI/TextArea.h"
-
-// Third-party includes
-
-// stdlib
-#include <sstream>
+#include "../functions.h"
 
 namespace Falltergeist
 {

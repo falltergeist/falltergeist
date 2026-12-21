@@ -1,20 +1,18 @@
 #pragma once
 
-// Project includes
-#include "Base/Singleton.h"
-#include "Format/Int/File.h"
-
-// Third-party includes
-#include "falltergeist/vfs/VFS.h"
-
-// stdlib
+// C++ standard includes
 #include <fstream>
 #include <functional>
-#include <string>
 #include <map>
 #include <memory>
+#include <string>
 #include <unordered_map>
 #include <vector>
+
+// Falltergeist includes
+#include "Base/Singleton.h"
+#include "Format/Int/File.h"
+#include "falltergeist/vfs/VFS.h"
 
 namespace Falltergeist
 {

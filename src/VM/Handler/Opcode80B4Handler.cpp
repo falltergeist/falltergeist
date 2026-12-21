@@ -1,12 +1,12 @@
-// Project includes
+// Related header
 #include "../../VM/Handler/Opcode80B4Handler.h"
-#include "../../VM/Script.h"
 
-// Third-party includes
-
-// stdlib
+// C++ standard includes
 #include <cstdlib>
 #include <ctime>
+
+// Falltergeist includes
+#include "../../VM/Script.h"
 
 namespace Falltergeist
 {

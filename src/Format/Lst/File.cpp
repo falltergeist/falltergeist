@@ -1,13 +1,13 @@
-// Project includes
-#include "../Dat/Stream.h"
+// Related header
 #include "../Lst/File.h"
 
-// Third-party includes
-
-// stdlib
+// C++ standard includes
 #include <algorithm>
-#include <functional>
 #include <cctype>
+#include <functional>
+
+// Falltergeist includes
+#include "../Dat/Stream.h"
 
 namespace Falltergeist
 {

@@ -1,9 +1,5 @@
-﻿// Project includes
+// Related header
 #include "../Map/Elevation.h"
-
-// Third-party includes
-
-// stdlib
 
 namespace Falltergeist
 {

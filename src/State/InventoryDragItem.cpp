@@ -1,9 +1,14 @@
-// Project includes
+// Related header
 #include "../State/InventoryDragItem.h"
-#include "../Game/Game.h"
+
+// C++ standard includes
+#include <sstream>
+
+// Falltergeist includes
 #include "../Game/ArmorItemObject.h"
 #include "../Game/CritterObject.h"
 #include "../Game/DudeObject.h"
+#include "../Game/Game.h"
 #include "../Game/Object.h"
 #include "../Game/ObjectFactory.h"
 #include "../Game/WeaponItemObject.h"
@@ -15,11 +20,6 @@
 #include "../UI/ImageButton.h"
 #include "../UI/ImageList.h"
 #include "../UI/TextArea.h"
-
-// Third-party includes
-
-// stdlib
-#include <sstream>
 
 namespace Falltergeist
 {

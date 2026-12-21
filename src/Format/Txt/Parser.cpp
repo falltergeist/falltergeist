@@ -1,9 +1,7 @@
-// Project includes
+// Related header
 #include "../Txt/Parser.h"
 
-// Third-party includes
-
-// stdlib
+// C++ standard includes
 #include <algorithm>
 #include <functional>
 

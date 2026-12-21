@@ -1,9 +1,5 @@
-﻿// Project includes
+// Related header
 #include "../Map/Script.h"
-
-// Third-party includes
-
-// stdlib
 
 namespace Falltergeist
 {

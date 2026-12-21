@@ -1,24 +1,24 @@
 #pragma once
 
-// Project includes
+// C++ standard includes
+#include <memory>
+#include <string>
+#include <vector>
+
+// Third party includes
+#include <GL/glew.h>
+#include <SDL.h>
+#include <glm/glm.hpp>
+
+// Falltergeist includes
 #include "../Graphics/Color.h"
 #include "../Graphics/IRendererConfig.h"
 #include "../Graphics/Point.h"
 #include "../Graphics/Rectangle.h"
+#include "../Graphics/SdlWindow.h"
 #include "../Graphics/Shader.h"
 #include "../Graphics/Size.h"
-#include "../Graphics/SdlWindow.h"
 #include "../ILogger.h"
-
-// Third-party includes
-#include <glm/glm.hpp>
-#include <GL/glew.h>
-#include <SDL.h>
-
-// stdlib
-#include <memory>
-#include <string>
-#include <vector>
 
 namespace Falltergeist
 {

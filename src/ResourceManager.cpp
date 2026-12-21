@@ -1,11 +1,25 @@
-﻿// Project includes
+// Related header
+#include "ResourceManager.h"
+
+// C++ standard includes
+#include <fstream>
+#include <iomanip>
+#include <locale>
+#include <memory>
+#include <sstream>
+#include <utility>
+
+// Third party includes
+#include <SDL_image.h>
+
+// Falltergeist includes
 #include "CrossPlatform.h"
 #include "Exception.h"
 #include "Format/Acm/File.h"
 #include "Format/Bio/File.h"
-#include "Format/Dat/Stream.h"
 #include "Format/Dat/File.h"
 #include "Format/Dat/Item.h"
+#include "Format/Dat/Stream.h"
 #include "Format/Fon/File.h"
 #include "Format/Frm/File.h"
 #include "Format/Gam/File.h"
@@ -20,33 +34,21 @@
 #include "Format/Pro/File.h"
 #include "Format/Rix/File.h"
 #include "Format/Sve/File.h"
-#include "Format/Txt/CityFile.h"
 #include "Format/Txt/CSVBasedFile.h"
+#include "Format/Txt/CityFile.h"
 #include "Format/Txt/MapsFile.h"
 #include "Format/Txt/WorldmapFile.h"
 #include "Game/Location.h"
 #include "Graphics/Font.h"
 #include "Graphics/Font/AAF.h"
 #include "Graphics/Font/FON.h"
-#include "Graphics/Texture.h"
 #include "Graphics/Shader.h"
-#include "Logger.h"
-#include "ResourceManager.h"
+#include "Graphics/Texture.h"
 #include "Ini/File.h"
+#include "Logger.h"
 #include "falltergeist/vfs/DatArchiveDriver.h"
-#include "falltergeist/vfs/NativeDriver.h"
 #include "falltergeist/vfs/MemoryDriver.h"
-
-// Third-party includes
-#include <SDL_image.h>
-
-// stdlib
-#include <fstream>
-#include <sstream>
-#include <iomanip>
-#include <locale>
-#include <memory>
-#include <utility>
+#include "falltergeist/vfs/NativeDriver.h"
 
 namespace Falltergeist {
     using Size = Graphics::Size;

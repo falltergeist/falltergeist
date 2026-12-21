@@ -1,9 +1,7 @@
-// Project includes
+// Related header
 #include "../../Format/Dat/Item.h"
 
-// Third-party includes
-
-// stdlib
+// C++ standard includes
 #include <algorithm>
 
 namespace Falltergeist

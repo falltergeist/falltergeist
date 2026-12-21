@@ -1,11 +1,11 @@
-// Project includes
-#include "../UI/Image.h"
+// Related header
 #include "../UI/ImageList.h"
 
-// Third-party includes
-
-// stdlib
+// C++ standard includes
 #include <memory>
+
+// Falltergeist includes
+#include "../UI/Image.h"
 
 namespace Falltergeist
 {

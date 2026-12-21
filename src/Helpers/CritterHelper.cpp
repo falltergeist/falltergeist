@@ -1,12 +1,10 @@
-// Project includes
+// Related header
 #include "../Helpers/CritterHelper.h"
+
+// Falltergeist includes
 #include "../Game/ArmorItemObject.h"
 #include "../Game/Defines.h"
 #include "../Game/WeaponItemObject.h"
-
-// Third-party includes
-
-// stdlib
 
 namespace Falltergeist
 {

@@ -1,9 +1,5 @@
-// Project includes
+// Related header
 #include "../Game/Elevator.h"
-
-// Third-party includes
-
-// stdlib
 
 namespace Falltergeist
 {

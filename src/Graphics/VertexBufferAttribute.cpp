@@ -1,9 +1,7 @@
-// Project includes
+// Related header
 #include "../Graphics/VertexBufferAttribute.h"
 
-// Third-party includes
-
-// stdlib
+// C++ standard includes
 #include <stdexcept>
 
 namespace Falltergeist {

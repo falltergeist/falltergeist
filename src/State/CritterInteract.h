@@ -1,13 +1,9 @@
 #pragma once
 
-// Project includes
-#include "../State/State.h"
+// Falltergeist includes
 #include "../Game/Timer.h"
+#include "../State/State.h"
 #include "../UI/IResourceManager.h"
-
-// Third-party includes
-
-// stdlib
 
 namespace Falltergeist
 {

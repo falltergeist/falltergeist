@@ -1,14 +1,12 @@
 #pragma once
 
-// Project includes
-#include "../../Format/Dat/Item.h"
-#include "../../Format/Enums.h"
-
-// Third-party includes
-
-// stdlib
+// C++ standard includes
 #include <string>
 #include <vector>
+
+// Falltergeist includes
+#include "../../Format/Dat/Item.h"
+#include "../../Format/Enums.h"
 
 namespace Falltergeist
 {

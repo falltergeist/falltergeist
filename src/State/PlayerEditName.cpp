@@ -1,20 +1,20 @@
-// Project includes
+// Related header
 #include "../State/PlayerEditName.h"
-#include "../functions.h"
+
+// C++ standard includes
+#include <cstdint>
+
+// Falltergeist includes
 #include "../Game/DudeObject.h"
 #include "../Game/Game.h"
 #include "../Graphics/Renderer.h"
 #include "../ResourceManager.h"
 #include "../UI/Factory/ImageButtonFactory.h"
-#include "../UI/TextArea.h"
-#include "../UI/ImageButton.h"
 #include "../UI/Image.h"
+#include "../UI/ImageButton.h"
 #include "../UI/Rectangle.h"
-
-// Third-party includes
-
-// stdlib
-#include <cstdint>
+#include "../UI/TextArea.h"
+#include "../functions.h"
 
 namespace Falltergeist
 {

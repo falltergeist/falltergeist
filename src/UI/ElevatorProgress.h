@@ -1,12 +1,8 @@
 #pragma once
 
-// Project includes
+// Falltergeist includes
 #include "../Graphics/Sprite.h"
 #include "../UI/Base.h"
-
-// Third-party includes
-
-// stdlib
 
 namespace Falltergeist
 {

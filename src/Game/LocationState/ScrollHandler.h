@@ -1,14 +1,10 @@
 #pragma once
 
-// Project includes
-#include "../../Input/Mouse.h"
+// Falltergeist includes
 #include "../../Base/Delegate.h"
-#include "../../UI/ScrollHitBox.h"
 #include "../../Graphics/Point.h"
-
-// Third-party includes
-
-// stdlib
+#include "../../Input/Mouse.h"
+#include "../../UI/ScrollHitBox.h"
 
 namespace Falltergeist::Game::LocationState {
     class ScrollHandler final {

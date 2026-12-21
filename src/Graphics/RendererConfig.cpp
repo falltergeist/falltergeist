@@ -1,9 +1,5 @@
-// Project includes
+// Related header
 #include "../Graphics/RendererConfig.h"
-
-// Third-party includes
-
-// stdlib
 
 namespace Falltergeist
 {

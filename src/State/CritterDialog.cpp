@@ -1,5 +1,11 @@
-// Project includes
+// Related header
 #include "../State/CritterDialog.h"
+
+// C++ standard includes
+#include <algorithm>
+#include <vector>
+
+// Falltergeist includes
 #include "../Exception.h"
 #include "../Format/Int/File.h"
 #include "../Format/Int/Procedure.h"
@@ -18,12 +24,6 @@
 #include "../UI/TextArea.h"
 #include "../VM/Script.h"
 #include "../functions.h"
-
-// Third-party includes
-
-// stdlib
-#include <algorithm>
-#include <vector>
 
 namespace Falltergeist {
     namespace State {

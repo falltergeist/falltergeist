@@ -1,12 +1,10 @@
-// Project includes
+// Related header
 #include "../Game/SpatialObject.h"
+
+// Falltergeist includes
 #include "../PathFinding/Hexagon.h"
 #include "../UI/TextArea.h"
 #include "../VM/Script.h"
-
-// Third-party includes
-
-// stdlib
 
 namespace Falltergeist
 {

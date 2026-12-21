@@ -1,11 +1,9 @@
-// Project includes
+// Related header
 #include "../Graphics/CritterAnimationFactory.h"
-#include "../Helpers/CritterAnimationHelper.h"
+
+// Falltergeist includes
 #include "../Game/Defines.h"
-
-// Third-party includes
-
-// stdlib
+#include "../Helpers/CritterAnimationHelper.h"
 
 namespace Falltergeist
 {

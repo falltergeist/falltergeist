@@ -1,13 +1,11 @@
 #pragma once
 
-// Project includes
-#include "Texture.h"
-
-// Third-party includes
+// Third party includes
 #include <GL/glew.h>
 #include <glm/vec4.hpp>
 
-// stdlib
+// Falltergeist includes
+#include "Texture.h"
 
 namespace Falltergeist
 {

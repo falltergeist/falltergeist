@@ -1,16 +1,14 @@
-// Project includes
+// Related header
+#include "../Graphics/Sprite.h"
+
+// Falltergeist includes
 #include "../Game/DudeObject.h"
 #include "../Game/Game.h"
 #include "../Graphics/AnimatedPalette.h"
-#include "../Graphics/Sprite.h"
 #include "../LocationCamera.h"
 #include "../PathFinding/Hexagon.h"
 #include "../ResourceManager.h"
 #include "../State/Location.h"
-
-// Third-party includes
-
-// stdlib
 
 namespace Falltergeist
 {

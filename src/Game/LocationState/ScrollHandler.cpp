@@ -1,9 +1,5 @@
-// Project includes
+// Related header
 #include "../../Game/LocationState/ScrollHandler.h"
-
-// Third-party includes
-
-// stdlib
 
 namespace Falltergeist::Game::LocationState {
 

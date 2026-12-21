@@ -1,10 +1,8 @@
-// Project includes
-#include "../ResourceManager.h"
+// Related header
 #include "../UI/BigCounter.h"
 
-// Third-party includes
-
-// stdlib
+// Falltergeist includes
+#include "../ResourceManager.h"
 
 namespace Falltergeist
 {

@@ -1,9 +1,5 @@
-// Project includes
+// Related header
 #include "../Event/State.h"
-
-// Third-party includes
-
-// stdlib
 
 namespace Falltergeist
 {

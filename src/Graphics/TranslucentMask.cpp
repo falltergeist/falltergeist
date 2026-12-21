@@ -1,15 +1,14 @@
-// Project includes
-#include "TranslucentMask.h"
+// Related header
+#include "../Graphics/TranslucentMask.h"
+
+// Falltergeist includes
+#include "../Game/Game.h"
+#include "../ResourceManager.h"
 #include "GLCheck.h"
 #include "IndexBuffer.h"
 #include "Renderer.h"
+#include "TranslucentMask.h"
 #include "VertexArray.h"
-#include "../Game/Game.h"
-#include "../ResourceManager.h"
-
-// Third-party includes
-
-// stdlib
 
 namespace Falltergeist
 {

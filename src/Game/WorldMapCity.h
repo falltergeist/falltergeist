@@ -1,13 +1,9 @@
 #pragma once
 
-// Project includes
+// Falltergeist includes
 #include "Format/Txt/CityFile.h"
 #include "Graphics/TranslucentMask.h"
 #include "UI/TextArea.h"
-
-// Third-party includes
-
-// stdlib
 
 namespace Falltergeist::Game {
     class WorldMapCity final {

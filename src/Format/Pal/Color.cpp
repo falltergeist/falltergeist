@@ -1,9 +1,5 @@
-// Project includes
+// Related header
 #include "../Pal/Color.h"
-
-// Third-party includes
-
-// stdlib
 
 namespace Falltergeist
 {

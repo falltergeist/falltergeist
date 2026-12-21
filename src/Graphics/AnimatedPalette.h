@@ -1,15 +1,15 @@
 #pragma once
 
-// Project includes
-#include "../Format/Enums.h"
-#include "../Graphics/Renderer.h"
-
-// Third-party includes
-#include <glm/glm.hpp>
-
-// stdlib
+// C++ standard includes
 #include <array>
 #include <vector>
+
+// Third party includes
+#include <glm/glm.hpp>
+
+// Falltergeist includes
+#include "../Format/Enums.h"
+#include "../Graphics/Renderer.h"
 
 namespace Falltergeist
 {

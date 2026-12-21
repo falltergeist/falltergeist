@@ -3,12 +3,10 @@
 // and then adapted for Falltergeist. All credit goes to the original authors.
 // Link to the plugin: https://github.com/gemrb/gemrb/tree/8e759bc6874a80d4a8d73bf79603624465b3aeb0/gemrb/plugins/ACMReader
 
-// Project includes
+// Related header
 #include "../Acm/Decoder.h"
 
-// Third-party includes
-
-// stdlib
+// C++ standard includes
 #include <cstdlib>
 
 namespace Falltergeist

@@ -1,5 +1,7 @@
-// Project includes
+// Related header
 #include "../State/WorldMap.h"
+
+// Falltergeist includes
 #include "../Game/Game.h"
 #include "../Game/WorldMapCity.h"
 #include "../Graphics/Renderer.h"
@@ -11,10 +13,6 @@
 #include "../UI/Image.h"
 #include "../UI/ImageButton.h"
 #include "../UI/ImageList.h"
-
-// Third-party includes
-
-// stdlib
 
 namespace Falltergeist
 {

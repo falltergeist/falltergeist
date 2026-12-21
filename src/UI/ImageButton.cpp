@@ -1,15 +1,13 @@
-// Project includes
+// Related header
 #include "../UI/ImageButton.h"
+
+// Falltergeist includes
 #include "../Audio/Mixer.h"
 #include "../Event/Event.h"
 #include "../Event/Mouse.h"
 #include "../Exception.h"
 #include "../Game/Game.h"
 #include "../ResourceManager.h"
-
-// Third-party includes
-
-// stdlib
 
 namespace Falltergeist {
     namespace UI {

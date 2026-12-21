@@ -1,14 +1,12 @@
-// Project includes
+// Related header
 #include "../Graphics/ObjectUIFactory.h"
-#include "../ResourceManager.h"
+
+// Falltergeist includes
 #include "../Format/Frm/File.h"
+#include "../ResourceManager.h"
 #include "../UI/Animation.h"
 #include "../UI/AnimationQueue.h"
 #include "../UI/Image.h"
-
-// Third-party includes
-
-// stdlib
 
 namespace Falltergeist
 {

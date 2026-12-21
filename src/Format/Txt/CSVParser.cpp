@@ -1,9 +1,7 @@
-// Project includes
+// Related header
 #include "../../Format/Txt/CSVParser.h"
 
-// Third-party includes
-
-// stdlib
+// C++ standard includes
 #include <algorithm>
 #include <sstream>
 

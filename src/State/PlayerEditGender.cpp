@@ -1,19 +1,17 @@
-// Project includes
+// Related header
 #include "../State/PlayerEditGender.h"
-#include "../functions.h"
+
+// Falltergeist includes
 #include "../Game/DudeObject.h"
 #include "../Game/Game.h"
 #include "../Graphics/Renderer.h"
 #include "../ResourceManager.h"
 #include "../UI/Factory/ImageButtonFactory.h"
-#include "../UI/ImageList.h"
 #include "../UI/Image.h"
-#include "../UI/TextArea.h"
 #include "../UI/ImageButton.h"
-
-// Third-party includes
-
-// stdlib
+#include "../UI/ImageList.h"
+#include "../UI/TextArea.h"
+#include "../functions.h"
 
 namespace Falltergeist
 {

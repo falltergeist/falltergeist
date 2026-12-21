@@ -1,14 +1,14 @@
-// Project includes
-#include "Exception.h"
+// Related header
 #include "functions.h"
-#include "ResourceManager.h"
+
+// C++ standard includes
+#include <algorithm>
+
+// Falltergeist includes
+#include "Exception.h"
 #include "Format/Msg/File.h"
 #include "Format/Msg/Message.h"
-
-// Third-party includes
-
-// stdlib
-#include <algorithm>
+#include "ResourceManager.h"
 
 namespace Falltergeist
 {

@@ -1,7 +1,11 @@
-// Project includes
+// Related header
 #include "../State/PlayerEdit.h"
+
+// C++ standard includes
+#include <sstream>
+
+// Falltergeist includes
 #include "../Font.h"
-#include "../functions.h"
 #include "../Game/DudeObject.h"
 #include "../Game/Game.h"
 #include "../Graphics/Color.h"
@@ -15,14 +19,10 @@
 #include "../UI/HiddenMask.h"
 #include "../UI/Image.h"
 #include "../UI/ImageList.h"
+#include "../UI/Rectangle.h"
 #include "../UI/TextArea.h"
 #include "../UI/TextAreaList.h"
-#include "../UI/Rectangle.h"
-
-// Third-party includes
-
-// stdlib
-#include <sstream>
+#include "../functions.h"
 
 namespace Falltergeist
 {

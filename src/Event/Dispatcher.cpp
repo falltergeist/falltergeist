@@ -1,15 +1,15 @@
-// Project includes
+// Related header
 #include "../Event/Dispatcher.h"
+
+// C++ standard includes
+#include <memory>
+#include <type_traits>
+#include <utility>
+
+// Falltergeist includes
 #include "../Event/Keyboard.h"
 #include "../Event/Mouse.h"
 #include "../Event/State.h"
-
-// Third-party includes
-
-// stdlib
-#include <type_traits>
-#include <memory>
-#include <utility>
 
 namespace Falltergeist
 {

@@ -1,10 +1,8 @@
-// Project includes
+// Related header
 #include "../Fon/File.h"
+
+// Falltergeist includes
 #include "../Dat/Stream.h"
-
-// Third-party includes
-
-// stdlib
 
 namespace Falltergeist
 {

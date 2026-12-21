@@ -1,15 +1,13 @@
-// Project includes
+// Related header
 #include "../../VM/Handler/Opcode80A7Handler.h"
+
+// Falltergeist includes
 #include "../../Game/Game.h"
 #include "../../Game/Object.h"
 #include "../../PathFinding/Hexagon.h"
 #include "../../PathFinding/HexagonGrid.h"
 #include "../../State/Location.h"
 #include "../../VM/Script.h"
-
-// Third-party includes
-
-// stdlib
 
 namespace Falltergeist
 {

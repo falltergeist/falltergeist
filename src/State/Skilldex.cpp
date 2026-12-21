@@ -1,6 +1,7 @@
-// Project includes
+// Related header
 #include "../State/Skilldex.h"
-#include "../functions.h"
+
+// Falltergeist includes
 #include "../Game/DudeObject.h"
 #include "../Game/Game.h"
 #include "../Graphics/Color.h"
@@ -17,10 +18,7 @@
 #include "../UI/Image.h"
 #include "../UI/ImageButton.h"
 #include "../UI/TextArea.h"
-
-// Third-party includes
-
-// stdlib
+#include "../functions.h"
 
 namespace Falltergeist
 {

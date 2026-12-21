@@ -1,5 +1,13 @@
-// Project includes
+// Related header
 #include "../Audio/Mixer.h"
+
+// C++ standard includes
+#include <string>
+
+// Third party includes
+#include <SDL.h>
+
+// Falltergeist includes
 #include "../Base/Buffer.h"
 #include "../Exception.h"
 #include "../Format/Acm/File.h"
@@ -7,12 +15,6 @@
 #include "../ResourceManager.h"
 #include "../Settings.h"
 #include "../UI/MvePlayer.h"
-
-// Third-party includes
-#include <SDL.h>
-
-// stdlib
-#include <string>
 
 namespace Falltergeist
 {

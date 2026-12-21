@@ -1,13 +1,9 @@
 #pragma once
 
-// Project includes
+// C++ standard includes
 #include <list>
 #include <string>
 #include <vector>
-
-// Third-party includes
-
-// stdlib
 
 namespace Falltergeist
 {

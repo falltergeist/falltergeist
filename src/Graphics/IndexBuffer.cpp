@@ -1,11 +1,11 @@
-// Project includes
+// Related header
 #include "../Graphics/IndexBuffer.h"
-#include "../Graphics/GLCheck.h"
 
-// Third-party includes
-
-// stdlib
+// C++ standard includes
 #include <stdexcept>
+
+// Falltergeist includes
+#include "../Graphics/GLCheck.h"
 
 namespace Falltergeist {
     namespace Graphics {

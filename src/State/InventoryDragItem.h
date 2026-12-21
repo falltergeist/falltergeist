@@ -1,11 +1,7 @@
 #pragma once
 
-// Project includes
+// Falltergeist includes
 #include "../State/State.h"
-
-// Third-party includes
-
-// stdlib
 
 namespace Falltergeist
 {

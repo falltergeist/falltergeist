@@ -1,9 +1,7 @@
-// Project includes
+// Related header
 #include "../UI/FpsCounter.h"
 
-// Third-party includes
-
-// stdlib
+// C++ standard includes
 #include <sstream>
 
 namespace Falltergeist

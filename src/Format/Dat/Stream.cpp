@@ -1,14 +1,16 @@
-﻿// Project includes
+// Related header
 #include "../../Format/Dat/Stream.h"
-#include "../../Format/Dat/Entry.h"
-#include "../../Format/Dat/File.h"
 
-// Third-party includes
+// C++ standard includes
+#include <algorithm>
+#include <cstring>
+
+// Third party includes
 #include "zlib.h"
 
-// stdlib
-#include <cstring>
-#include <algorithm>
+// Falltergeist includes
+#include "../../Format/Dat/Entry.h"
+#include "../../Format/Dat/File.h"
 
 namespace Falltergeist
 {

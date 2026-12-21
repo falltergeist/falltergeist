@@ -1,9 +1,5 @@
-// Project includes
+// Related header
 #include "../../Format/Aaf/Glyph.h"
-
-// Third-party includes
-
-// stdlib
 
 namespace Falltergeist
 {

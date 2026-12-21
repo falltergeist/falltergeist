@@ -1,13 +1,11 @@
 #pragma once
 
-// Project includes
-
-// Third-party includes
-#include <GL/glew.h>
-
-// stdlib
-#include <cstdlib>
+// C++ standard includes
 #include <cstdio>
+#include <cstdlib>
+
+// Third party includes
+#include <GL/glew.h>
 
 #define GL_CHECK(x) do { \
             x; \

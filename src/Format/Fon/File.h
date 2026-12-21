@@ -1,13 +1,11 @@
-﻿#pragma once
+#pragma once
 
-// Project includes
+// C++ standard includes
+#include <vector>
+
+// Falltergeist includes
 #include "../Dat/Item.h"
 #include "../Fon/Glyph.h"
-
-// Third-party includes
-
-// stdlib
-#include <vector>
 
 namespace Falltergeist
 {

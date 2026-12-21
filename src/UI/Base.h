@@ -1,16 +1,14 @@
 #pragma once
 
-// Project includes
+// C++ standard includes
+#include <memory>
+
+// Falltergeist includes
 #include "../Event/EventTarget.h"
 #include "../Graphics/Point.h"
 #include "../Graphics/Size.h"
 #include "../Graphics/TransFlags.h"
 #include "../UI/Base.h"
-
-// Third-party includes
-
-// stdlib
-#include <memory>
 
 namespace Falltergeist
 {

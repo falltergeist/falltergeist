@@ -1,15 +1,13 @@
 #pragma once
 
-// Project includes
+// C++ standard includes
+#include <memory>
+#include <vector>
+
+// Falltergeist includes
 #include "../Input/Mouse.h"
 #include "../State/State.h"
 #include "../UI/IResourceManager.h"
-
-// Third-party includes
-
-// stdlib
-#include <memory>
-#include <vector>
 
 namespace Falltergeist
 {

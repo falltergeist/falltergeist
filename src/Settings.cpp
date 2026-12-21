@@ -1,14 +1,14 @@
-// Project includes
-#include "CrossPlatform.h"
-#include "Logger.h"
-#include "Ini/File.h"
-#include "Ini/Writer.h"
+// Related header
 #include "Settings.h"
 
-// Third-party includes
-
-// stdlib
+// C++ standard includes
 #include <string>
+
+// Falltergeist includes
+#include "CrossPlatform.h"
+#include "Ini/File.h"
+#include "Ini/Writer.h"
+#include "Logger.h"
 
 namespace Falltergeist
 {

@@ -1,12 +1,12 @@
-﻿// Project includes
-#include "../../Exception.h"
+// Related header
 #include "../../Format/Msg/File.h"
-#include "../../Format/Dat/Stream.h"
 
-// Third-party includes
-
-// stdlib
+// C++ standard includes
 #include <string>
+
+// Falltergeist includes
+#include "../../Exception.h"
+#include "../../Format/Dat/Stream.h"
 
 namespace Falltergeist
 {

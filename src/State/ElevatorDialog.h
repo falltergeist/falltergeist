@@ -1,16 +1,14 @@
 #pragma once
 
-// Project includes
+// C++ standard includes
+#include <map>
+#include <vector>
+
+// Falltergeist includes
+#include "../Game/Elevator.h"
 #include "../ILogger.h"
 #include "../State/State.h"
 #include "../UI/IResourceManager.h"
-#include "../Game/Elevator.h"
-
-// Third-party includes
-
-// stdlib
-#include <map>
-#include <vector>
 
 namespace Falltergeist
 {

@@ -1,11 +1,9 @@
-// Project includes
-#include "../Graphics/Rect.h"
-#include "../UI/TextArea.h"
+// Related header
 #include "../UI/TextAreaList.h"
 
-// Third-party includes
-
-// stdlib
+// Falltergeist includes
+#include "../Graphics/Rect.h"
+#include "../UI/TextArea.h"
 
 namespace Falltergeist
 {

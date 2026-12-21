@@ -1,18 +1,20 @@
-// Project includes
+// Related header
+#include "../UI/TextArea.h"
+
+// C++ standard includes
+#include <algorithm>
+#include <sstream>
+
+// Third party includes
+#include <SDL.h>
+
+// Falltergeist includes
 #include "../CrossPlatform.h"
 #include "../Event/Mouse.h"
 #include "../Game/Game.h"
 #include "../Graphics/Font.h"
 #include "../Graphics/Rect.h"
 #include "../ResourceManager.h"
-#include "../UI/TextArea.h"
-
-// Third-party includes
-#include <SDL.h>
-
-// stdlib
-#include <algorithm>
-#include <sstream>
 
 namespace Falltergeist
 {

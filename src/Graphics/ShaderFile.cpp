@@ -1,12 +1,12 @@
-// Project includes
+// Related header
 #include "../Graphics/ShaderFile.h"
+
+// C++ standard includes
+#include <sstream>
+
+// Falltergeist includes
 #include "../Exception.h"
 #include "../ResourceManager.h"
-
-// Third-party includes
-
-// stdlib
-#include <sstream>
 
 namespace Falltergeist {
     namespace Graphics {

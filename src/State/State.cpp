@@ -1,17 +1,17 @@
-// Project includes
+// Related header
 #include "../State/State.h"
+
+// C++ standard includes
+#include <algorithm>
+#include <memory>
+
+// Falltergeist includes
 #include "../Event/State.h"
 #include "../Game/Game.h"
 #include "../Graphics/Renderer.h"
 #include "../UI/ImageList.h"
 #include "../UI/SmallCounter.h"
 #include "../UI/TextArea.h"
-
-// Third-party includes
-
-// stdlib
-#include <algorithm>
-#include <memory>
 
 namespace Falltergeist
 {

@@ -1,18 +1,18 @@
-// Project includes
+// Related header
+#include "../Graphics/Tilemap.h"
+
+// C++ standard includes
+#include <memory>
+
+// Falltergeist includes
 #include "../Game/Game.h"
 #include "../Graphics/AnimatedPalette.h"
 #include "../Graphics/GLCheck.h"
 #include "../Graphics/IndexBuffer.h"
 #include "../Graphics/Shader.h"
 #include "../Graphics/Sprite.h"
-#include "../Graphics/Tilemap.h"
 #include "../ResourceManager.h"
 #include "../State/Location.h"
-
-// Third-party includes
-
-// stdlib
-#include <memory>
 
 namespace Falltergeist {
     namespace Graphics {

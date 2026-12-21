@@ -1,12 +1,10 @@
 #pragma once
 
-// Project includes
-#include "../Event/IEvent.h"
-
-// Third-party includes
-
-// stdlib
+// C++ standard includes
 #include <string>
+
+// Falltergeist includes
+#include "../Event/IEvent.h"
 
 namespace Falltergeist {
     namespace Event {

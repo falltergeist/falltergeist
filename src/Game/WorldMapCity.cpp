@@ -1,10 +1,9 @@
-// Project includes
-#include "WorldMapCity.h"
+// Related header
+#include "../Game/WorldMapCity.h"
+
+// Falltergeist includes
 #include "ResourceManager.h"
-
-// Third-party includes
-
-// stdlib
+#include "WorldMapCity.h"
 
 namespace Falltergeist::Game {
     WorldMapCity::WorldMapCity(Format::Txt::City city, std::shared_ptr<Graphics::TranslucentMask> sprite) {

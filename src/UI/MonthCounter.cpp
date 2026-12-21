@@ -1,9 +1,5 @@
-// Project includes
+// Related header
 #include "../UI/MonthCounter.h"
-
-// Third-party includes
-
-// stdlib
 
 namespace Falltergeist
 {

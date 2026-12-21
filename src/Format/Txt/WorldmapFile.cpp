@@ -1,13 +1,13 @@
-// Project includes
+// Related header
+#include "../Txt/WorldmapFile.h"
+
+// C++ standard includes
+#include <sstream>
+
+// Falltergeist includes
 #include "../Dat/Stream.h"
 #include "../Ini/File.h"
 #include "../Txt/Lexer.h"
-#include "../Txt/WorldmapFile.h"
-
-// Third-party includes
-
-// stdlib
-#include <sstream>
 
 namespace Falltergeist
 {

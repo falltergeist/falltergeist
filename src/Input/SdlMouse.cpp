@@ -1,10 +1,8 @@
-// Project includes
+// Related header
 #include "../Input/SdlMouse.h"
+
+// Falltergeist includes
 #include "../Exception.h"
-
-// Third-party includes
-
-// stdlib
 
 namespace Falltergeist {
     namespace Input {

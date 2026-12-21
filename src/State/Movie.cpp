@@ -1,9 +1,12 @@
-// Project includes
+// Related header
 #include "../State/Movie.h"
+
+// Falltergeist includes
 #include "../Audio/Mixer.h"
 #include "../CrossPlatform.h"
 #include "../Event/Keyboard.h"
 #include "../Event/Mouse.h"
+#include "../Exception.h"
 #include "../Format/Lst/File.h"
 #include "../Format/Sve/File.h"
 #include "../Game/Game.h"
@@ -12,15 +15,10 @@
 #include "../Ini/Parser.h"
 #include "../Input/Mouse.h"
 #include "../ResourceManager.h"
-#include "../State/State.h"
 #include "../State/MainMenu.h"
+#include "../State/State.h"
 #include "../UI/MvePlayer.h"
 #include "../UI/TextArea.h"
-#include "../Exception.h"
-
-// Third-party includes
-
-// stdlib
 
 namespace Falltergeist
 {

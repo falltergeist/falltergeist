@@ -1,12 +1,10 @@
-// Project includes
+// Related header
 #include "../../VM/Handler/OpcodeA001Handler.h"
+
+// Falltergeist includes
 #include "../../Format/Int/File.h"
 #include "../../VM/Script.h"
 #include "../../VM/StackValue.h"
-
-// Third-party includes
-
-// stdlib
 
 namespace Falltergeist
 {

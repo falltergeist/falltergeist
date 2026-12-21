@@ -1,9 +1,7 @@
-// Project includes
+// Related header
 #include "../../Format/Txt/Lexer.h"
 
-// Third-party includes
-
-// stdlib
+// C++ standard includes
 #include <cctype>
 
 namespace Falltergeist

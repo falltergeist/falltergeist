@@ -1,5 +1,7 @@
-// Project includes
+// Related header
 #include "../Game/DoorSceneryObject.h"
+
+// Falltergeist includes
 #include "../Audio/Mixer.h"
 #include "../Event/Event.h"
 #include "../Game/Game.h"
@@ -8,10 +10,6 @@
 #include "../UI/Animation.h"
 #include "../UI/AnimationQueue.h"
 #include "../UI/TextArea.h"
-
-// Third-party includes
-
-// stdlib
 
 namespace Falltergeist
 {

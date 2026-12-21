@@ -1,22 +1,29 @@
-﻿// Project includes
+// Related header
 #include "../State/Location.h"
+
+// C++ standard includes
+#include <algorithm>
+#include <cstdlib>
+#include <list>
+#include <memory>
+
+// Falltergeist includes
 #include "../Audio/Mixer.h"
 #include "../Exception.h"
+#include "../Format/Gam/File.h"
 #include "../Format/Msg/File.h"
 #include "../Format/Txt/MapsFile.h"
-#include "../Format/Gam/File.h"
-#include "../functions.h"
 #include "../Game/ContainerItemObject.h"
 #include "../Game/Defines.h"
 #include "../Game/DoorSceneryObject.h"
 #include "../Game/ExitMiscObject.h"
 #include "../Game/Game.h"
 #include "../Game/LadderSceneryObject.h"
-#include "../Game/StairsSceneryObject.h"
 #include "../Game/Location.h"
 #include "../Game/LocationElevation.h"
 #include "../Game/ObjectFactory.h"
 #include "../Game/SpatialObject.h"
+#include "../Game/StairsSceneryObject.h"
 #include "../Game/WeaponItemObject.h"
 #include "../Helpers/GameLocationHelper.h"
 #include "../Helpers/GameObjectHelper.h"
@@ -36,14 +43,7 @@
 #include "../UI/TextArea.h"
 #include "../UI/Tile.h"
 #include "../UI/TileMap.h"
-
-// Third-party includes
-
-// stdlib
-#include <algorithm>
-#include <cstdlib>
-#include <list>
-#include <memory>
+#include "../functions.h"
 
 namespace Falltergeist
 {
@@ -1071,7 +1071,7 @@ namespace Falltergeist
 
                     auto orientation = dude->orientation() + 1;
 
-                    if (orientation >= Hexagon::HEX_SIDES) {
+                    if (orientation >= static_cast<int>(Hexagon::HEX_SIDES)) {
                         orientation = 0;
                     }
 

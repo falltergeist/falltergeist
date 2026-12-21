@@ -1,18 +1,16 @@
-﻿// DISCLAIMER.
+// DISCLAIMER.
 // This code was taken from the ACMReader plugin of the GemRB project (http://gemrb.org)
 // and then adapted for Falltergeist. All credit goes to the original authors.
 // Link to the plugin: https://github.com/gemrb/gemrb/tree/8e759bc6874a80d4a8d73bf79603624465b3aeb0/gemrb/plugins/ACMReader
 
-// Project includes
+// Related header
 #include "../Acm/File.h"
+
+// Falltergeist includes
+#include "../../Exception.h"
 #include "../Acm/Decoder.h"
 #include "../Acm/General.h"
 #include "../Acm/Unpacker.h"
-#include "../../Exception.h"
-
-// Third-party includes
-
-// stdlib
 
 namespace Falltergeist
 {
