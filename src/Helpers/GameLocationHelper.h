@@ -1,13 +1,11 @@
 #pragma once
 
-// Project includes
-#include "../ILogger.h"
-
-// Third-party includes
-
-// stdlib
+// C++ standard includes
 #include <memory>
 #include <string>
+
+// Falltergeist includes
+#include "../ILogger.h"
 
 namespace Falltergeist
 {

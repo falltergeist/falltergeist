@@ -1,16 +1,14 @@
-// Project includes
+// Related header
+#include "../Helpers/StateElevatorHelper.h"
+
+// Falltergeist includes
+#include "../Exception.h"
+#include "../Game/Elevator.h"
 #include "../Game/Game.h"
 #include "../Game/Location.h"
-#include "../Game/Elevator.h"
-#include "../Helpers/StateElevatorHelper.h"
+#include "../Ini/File.h"
 #include "../ResourceManager.h"
 #include "../Settings.h"
-#include "../Ini/File.h"
-#include "../Exception.h"
-
-// Third-party includes
-
-// stdlib
 
 namespace Falltergeist
 {

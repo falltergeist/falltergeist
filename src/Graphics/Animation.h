@@ -1,17 +1,15 @@
 #pragma once
 
-// Project includes
-#include "../Graphics/VertexArray.h"
-#include "../Graphics/VertexBuffer.h"
+// C++ standard includes
+#include <iosfwd>
+
+// Falltergeist includes
 #include "../Graphics/Renderer.h"
 #include "../Graphics/Shader.h"
 #include "../Graphics/Texture.h"
 #include "../Graphics/TransFlags.h"
-
-// Third-party includes
-
-// stdlib
-#include <iosfwd>
+#include "../Graphics/VertexArray.h"
+#include "../Graphics/VertexBuffer.h"
 
 namespace Falltergeist
 {

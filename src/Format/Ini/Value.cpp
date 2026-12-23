@@ -1,10 +1,9 @@
-// Project includes
-#include "../Ini/Parser.h"
+// Related header
+#include "../Ini/Value.h"
+
+// Falltergeist includes
 #include "../../Exception.h"
-
-// Third-party includes
-
-// stdlib
+#include "../Ini/Parser.h"
 
 namespace Falltergeist
 {

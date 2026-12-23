@@ -1,9 +1,7 @@
-// Project includes
+// Related header
 #include "../Ini/Section.h"
 
-// Third-party includes
-
-// stdlib
+// C++ standard includes
 #include <functional>
 
 namespace Falltergeist

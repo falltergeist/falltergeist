@@ -1,6 +1,13 @@
-﻿// Project includes
-#include "../Format/Frm/File.h"
+// Related header
+#include "../UI/Animation.h"
+
+// C++ standard includes
+#include <cmath>
+#include <memory>
+
+// Falltergeist includes
 #include "../Format/Frm/Direction.h"
+#include "../Format/Frm/File.h"
 #include "../Format/Frm/Frame.h"
 #include "../Game/DudeObject.h"
 #include "../Game/Game.h"
@@ -8,18 +15,11 @@
 #include "../Graphics/Rect.h"
 #include "../Graphics/Renderer.h"
 #include "../Graphics/Texture.h"
-#include "../PathFinding/Hexagon.h"
 #include "../LocationCamera.h"
+#include "../PathFinding/Hexagon.h"
 #include "../ResourceManager.h"
 #include "../State/Location.h"
-#include "../UI/Animation.h"
 #include "../UI/AnimationFrame.h"
-
-// Third-party includes
-
-// stdlib
-#include <cmath>
-#include <memory>
 
 namespace Falltergeist
 {

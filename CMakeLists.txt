@@ -93,7 +93,7 @@ file(GLOB_RECURSE SOURCES  src/*.cpp)
 
 if(MSVC)
     file(GLOB_RECURSE HEADERS  src/*.h)
-    set(_additional_includes "package/windows.rc" pchheader.cpp ${HEADERS})
+    set(_additional_includes "package/windows.rc" ${HEADERS})
 endif()
 
 add_executable(${PROJECT_NAME} main.cpp ${SOURCES} ${_additional_includes})
@@ -110,9 +110,6 @@ if(MSVC)
     set_property(TARGET ${PROJECT_NAME} APPEND PROPERTY LINK_FLAGS_RELEASE /NODEFAULTLIB:MSVCRTD)
     set_property(TARGET ${PROJECT_NAME} APPEND PROPERTY LINK_FLAGS_MINSIZEREL /NODEFAULTLIB:MSVCRTD)
     set_property(TARGET ${PROJECT_NAME} APPEND PROPERTY LINK_FLAGS_RELWITHDEBINFO /NODEFAULTLIB:MSVCRTD)
-
-    include(cmake/modules/PrecompiledHeader.cmake)
-    add_precompiled_header(${PROJECT_NAME} pchheader.h FORCEINCLUDE SOURCE_CXX pchheader.cpp)
 
     set_property(GLOBAL PROPERTY USE_FOLDERS ON)
     source_group(TREE "${CMAKE_CURRENT_SOURCE_DIR}" PREFIX "Source Files" FILES ${SOURCES})

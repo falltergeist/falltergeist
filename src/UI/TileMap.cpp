@@ -1,4 +1,16 @@
-﻿// Project includes
+// Related header
+#include "../UI/TileMap.h"
+
+// C++ standard includes
+#include <algorithm>
+#include <cmath>
+#include <memory>
+#include <vector>
+
+// Third party includes
+#include <SDL_image.h>
+
+// Falltergeist includes
 #include "../Format/Lst/File.h"
 #include "../Game/Game.h"
 #include "../Graphics/Point.h"
@@ -9,16 +21,6 @@
 #include "../ResourceManager.h"
 #include "../State/Location.h"
 #include "../UI/Tile.h"
-#include "../UI/TileMap.h"
-
-// Third-party includes
-#include <SDL_image.h>
-
-// stdlib
-#include <algorithm>
-#include <cmath>
-#include <memory>
-#include <vector>
 
 namespace  Falltergeist
 {

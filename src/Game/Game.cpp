@@ -1,4 +1,16 @@
-// Project includes
+// Related header
+#include "../Game/Game.h"
+
+// C++ standard includes
+#include <algorithm>
+#include <ctime>
+#include <memory>
+#include <sstream>
+
+// Third party includes
+#include <SDL_image.h>
+
+// Falltergeist includes
 #include "../Audio/Mixer.h"
 #include "../CrossPlatform.h"
 #include "../Event/Dispatcher.h"
@@ -6,29 +18,19 @@
 #include "../Exception.h"
 #include "../Format/Gam/File.h"
 #include "../Game/DudeObject.h"
-#include "../Game/Game.h"
 #include "../Game/Time.h"
 #include "../Graphics/AnimatedPalette.h"
 #include "../Graphics/Renderer.h"
 #include "../Graphics/RendererConfig.h"
+#include "../Graphics/SdlWindow.h"
 #include "../Input/Mouse.h"
 #include "../Input/SdlMouse.h"
 #include "../ResourceManager.h"
 #include "../Settings.h"
-#include "../State/State.h"
 #include "../State/Location.h"
+#include "../State/State.h"
 #include "../UI/FpsCounter.h"
 #include "../UI/TextArea.h"
-#include "../Graphics/SdlWindow.h"
-
-// Third-party includes
-#include <SDL_image.h>
-
-// stdlib
-#include <algorithm>
-#include <sstream>
-#include <ctime>
-#include <memory>
 
 namespace Falltergeist
 {

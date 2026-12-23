@@ -1,15 +1,13 @@
-// Project includes
+// Related header
+#include "../Helpers/StateLocationHelper.h"
+
+// Falltergeist includes
 #include "../Game/Game.h"
 #include "../Game/Location.h"
 #include "../Helpers/GameLocationHelper.h"
-#include "../Helpers/StateLocationHelper.h"
+#include "../PathFinding/Hexagon.h"
 #include "../State/Location.h"
 #include "../UI/ResourceManager.h"
-#include "../PathFinding/Hexagon.h"
-
-// Third-party includes
-
-// stdlib
 
 namespace Falltergeist
 {

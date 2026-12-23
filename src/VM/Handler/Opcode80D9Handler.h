@@ -1,10 +1,6 @@
 #pragma once
 
-// Project includes
-
-// Third-party includes
-
-// stdlib
+// Falltergeist includes
 #include "../../ILogger.h"
 #include "../../VM/OpcodeHandler.h"
 

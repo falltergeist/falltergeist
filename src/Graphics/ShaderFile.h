@@ -1,11 +1,7 @@
 #pragma once
 
-// Project includes
+// C++ standard includes
 #include <string>
-
-// Third-party includes
-
-// stdlib
 
 namespace Falltergeist {
     namespace Graphics {

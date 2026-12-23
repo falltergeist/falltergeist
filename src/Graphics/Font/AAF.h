@@ -1,12 +1,8 @@
 #pragma once
 
-// Project includes
+// Falltergeist includes
 #include "../../Format/Aaf/File.h"
 #include "../../Graphics/Font.h"
-
-// Third-party includes
-
-// stdlib
 
 namespace Falltergeist
 {

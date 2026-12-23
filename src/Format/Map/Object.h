@@ -1,10 +1,6 @@
-﻿#pragma once
+#pragma once
 
-// Project includes
-
-// Third-party includes
-
-// stdlib
+// C++ standard includes
 #include <memory>
 #include <vector>
 

@@ -1,11 +1,9 @@
-// Project includes
+// Related header
 #include "../../VM/Handler/Opcode8010Handler.h"
+
+// Falltergeist includes
 #include "../../VM/HaltException.h"
 #include "../../VM/Script.h"
-
-// Third-party includes
-
-// stdlib
 
 namespace Falltergeist
 {

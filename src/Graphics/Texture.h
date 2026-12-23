@@ -1,18 +1,18 @@
 #pragma once
 
-// Project includes
-#include "../Graphics/Point.h"
-#include "../Graphics/Size.h"
-#include "../Graphics/Pixels.h"
+// C++ standard includes
+#include <memory>
+#include <vector>
 
-// Third-party includes
+// Third party includes
 #include <GL/glew.h>
 #include <SDL.h>
 #include <SDL_opengl.h>
 
-// stdlib
-#include <memory>
-#include <vector>
+// Falltergeist includes
+#include "../Graphics/Pixels.h"
+#include "../Graphics/Point.h"
+#include "../Graphics/Size.h"
 
 namespace Falltergeist
 {

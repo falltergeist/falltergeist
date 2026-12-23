@@ -1,13 +1,13 @@
-// Project includes
-#include "../../Format/Aaf/Glyph.h"
+// Related header
 #include "../../Graphics/Font/AAF.h"
+
+// C++ standard includes
+#include <memory>
+
+// Falltergeist includes
+#include "../../Format/Aaf/Glyph.h"
 #include "../../Graphics/Pixels.h"
 #include "../../ResourceManager.h"
-
-// Third-party includes
-
-// stdlib
-#include <memory>
 
 namespace Falltergeist {
     namespace Graphics {

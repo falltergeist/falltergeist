@@ -1,5 +1,12 @@
-// Project includes
+// Related header
 #include "../Game/CritterObject.h"
+
+// C++ standard includes
+#include <array>
+#include <memory>
+#include <string>
+
+// Falltergeist includes
 #include "../Exception.h"
 #include "../Game/ArmorItemObject.h"
 #include "../Game/Defines.h"
@@ -7,20 +14,13 @@
 #include "../Game/ExitMiscObject.h"
 #include "../Game/Game.h"
 #include "../Game/WeaponItemObject.h"
-#include "../Helpers/CritterHelper.h"
 #include "../Graphics/CritterAnimationFactory.h"
+#include "../Helpers/CritterHelper.h"
 #include "../PathFinding/Hexagon.h"
 #include "../ResourceManager.h"
 #include "../State/Location.h"
 #include "../UI/AnimationFrame.h"
 #include "../UI/TextArea.h"
-
-// Third-party includes
-
-// stdlib
-#include <array>
-#include <string>
-#include <memory>
 
 namespace Falltergeist
 {

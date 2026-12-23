@@ -1,9 +1,7 @@
-// Project includes
+// Related header
 #include "../Graphics/Rectangle.h"
 
-// Third-party includes
-
-// stdlib
+// C++ standard includes
 #include <cassert>
 
 namespace Falltergeist {

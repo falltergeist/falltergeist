@@ -1,9 +1,5 @@
-// Project includes
+// Related header
 #include "../Graphics/AnimatedPalette.h"
-
-// Third-party includes
-
-// stdlib
 
 namespace Falltergeist
 {

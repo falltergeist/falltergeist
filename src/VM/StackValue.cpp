@@ -1,15 +1,15 @@
-// Project includes
-#include "../Game/Object.h"
-#include "../VM/ErrorException.h"
+// Related header
 #include "../VM/StackValue.h"
 
-// Third-party includes
-
-// stdlib
+// C++ standard includes
 #include <iomanip>
 #include <sstream>
 #include <stdexcept>
 #include <string>
+
+// Falltergeist includes
+#include "../Game/Object.h"
+#include "../VM/ErrorException.h"
 
 namespace Falltergeist
 {

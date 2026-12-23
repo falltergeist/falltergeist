@@ -1,12 +1,8 @@
 #pragma once
 
-// Project includes
+// Falltergeist includes
 #include "../Game/Object.h"
 #include "../UI/Image.h"
-
-// Third-party includes
-
-// stdlib
 
 namespace Falltergeist
 {

@@ -1,10 +1,8 @@
-// Project includes
+// Related header
 #include "../UI/ElevatorProgress.h"
+
+// Falltergeist includes
 #include "../Graphics/Rectangle.h"
-
-// Third-party includes
-
-// stdlib
 
 namespace Falltergeist
 {

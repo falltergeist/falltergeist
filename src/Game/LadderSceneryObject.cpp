@@ -1,22 +1,20 @@
-// Project includes
+// Related header
 #include "../Game/LadderSceneryObject.h"
-#include "../UI/TextArea.h"
-#include "../VM/Script.h"
-#include "../Logger.h"
+
+// Falltergeist includes
+#include "../Format/Txt/MapsFile.h"
 #include "../Game/Game.h"
 #include "../Game/Location.h"
-#include "../State/Location.h"
+#include "../Helpers/GameLocationHelper.h"
+#include "../Logger.h"
 #include "../PathFinding/Hexagon.h"
 #include "../PathFinding/HexagonGrid.h"
-#include "../Helpers/GameLocationHelper.h"
-#include "../UI/ResourceManager.h"
-#include "../Format/Txt/MapsFile.h"
 #include "../ResourceManager.h"
+#include "../State/Location.h"
 #include "../State/WorldMap.h"
-
-// Third-party includes
-
-// stdlib
+#include "../UI/ResourceManager.h"
+#include "../UI/TextArea.h"
+#include "../VM/Script.h"
 
 namespace Falltergeist
 {

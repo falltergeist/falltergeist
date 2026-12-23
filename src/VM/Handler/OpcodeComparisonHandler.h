@@ -1,13 +1,9 @@
 #pragma once
 
-// Project includes
+// Falltergeist includes
+#include "../../Exception.h"
 #include "../../ILogger.h"
 #include "../../VM/OpcodeHandler.h"
-#include "../../Exception.h"
-
-// Third-party includes
-
-// stdlib
 
 namespace Falltergeist
 {

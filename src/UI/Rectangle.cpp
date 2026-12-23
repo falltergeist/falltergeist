@@ -1,11 +1,9 @@
-// Project includes
-#include "../Game/Game.h"
-#include "../Graphics/Renderer.h"
+// Related header
 #include "../UI/Rectangle.h"
 
-// Third-party includes
-
-// stdlib
+// Falltergeist includes
+#include "../Game/Game.h"
+#include "../Graphics/Renderer.h"
 
 namespace Falltergeist::UI {
     Rectangle::Rectangle(const Graphics::Point &pos, const Graphics::Size &size, Graphics::Color color) : Base(pos), _size(size), _color(color) {

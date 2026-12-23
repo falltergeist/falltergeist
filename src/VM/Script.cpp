@@ -1,4 +1,12 @@
-// Project includes
+// Related header
+#include "../VM/Script.h"
+
+// C++ standard includes
+#include <ctime>
+#include <memory>
+#include <sstream>
+
+// Falltergeist includes
 #include "../Exception.h"
 #include "../Format/Int/File.h"
 #include "../Format/Int/Procedure.h"
@@ -12,15 +20,7 @@
 #include "../VM/ErrorException.h"
 #include "../VM/HaltException.h"
 #include "../VM/OpcodeFactory.h"
-#include "../VM/Script.h"
 #include "../VM/StackValue.h"
-
-// Third-party includes
-
-// stdlib
-#include <ctime>
-#include <memory>
-#include <sstream>
 
 namespace Falltergeist
 {

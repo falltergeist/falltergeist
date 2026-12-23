@@ -1,15 +1,11 @@
-﻿// DISCLAIMER.
+// DISCLAIMER.
 // This code was taken from the ACMReader plugin of the GemRB project (http://gemrb.org)
 // and then adapted for Falltergeist. All credit goes to the original authors.
 
 #pragma once
 
-// Project includes
+// Falltergeist includes
 #include "../Dat/Item.h"
-
-// Third-party includes
-
-// stdlib
 
 namespace Falltergeist
 {

@@ -1,10 +1,8 @@
-// Project includes
+// Related header
 #include "../UI/ScrollHitBox.h"
+
+// Falltergeist includes
 #include "../Event/Mouse.h"
-
-// Third-party includes
-
-// stdlib
 
 namespace Falltergeist::UI {
 

@@ -1,12 +1,12 @@
-// Project includes
+// Related header
 #include "../Graphics/VertexArray.h"
-#include "../Graphics/VertexBufferLayout.h"
-#include "../Graphics/GLCheck.h"
 
-// Third-party includes
-
-// stdlib
+// C++ standard includes
 #include <stdexcept>
+
+// Falltergeist includes
+#include "../Graphics/GLCheck.h"
+#include "../Graphics/VertexBufferLayout.h"
 
 namespace Falltergeist {
     namespace Graphics {

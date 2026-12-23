@@ -1,12 +1,10 @@
 #pragma once
 
-// Project includes
-#include "../../Base/Buffer.h"
-
-// Third-party includes
-
-// stdlib
+// C++ standard includes
 #include <cstdint>
+
+// Falltergeist includes
+#include "../../Base/Buffer.h"
 
 namespace Falltergeist
 {

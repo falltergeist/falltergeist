@@ -1,9 +1,5 @@
-// Project includes
+// Related header
 #include "../Fon/Glyph.h"
-
-// Third-party includes
-
-// stdlib
 
 namespace Falltergeist
 {

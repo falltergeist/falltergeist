@@ -1,5 +1,8 @@
-// Project includes
+// Related header
 #include "../Game/ObjectFactory.h"
+
+// Falltergeist includes
+#include "../Exception.h"
 #include "../Format/Int/File.h"
 #include "../Format/Msg/File.h"
 #include "../Format/Pro/File.h"
@@ -18,13 +21,8 @@
 #include "../Game/StairsSceneryObject.h"
 #include "../Game/WallObject.h"
 #include "../Game/WeaponItemObject.h"
-#include "../Exception.h"
 #include "../ResourceManager.h"
 #include "../VM/Script.h"
-
-// Third-party includes
-
-// stdlib
 
 namespace Falltergeist
 {

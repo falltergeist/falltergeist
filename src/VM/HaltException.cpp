@@ -1,9 +1,5 @@
-// Project includes
+// Related header
 #include "../VM/HaltException.h"
-
-// Third-party includes
-
-// stdlib
 
 namespace Falltergeist
 {

@@ -1,9 +1,5 @@
-// Project includes
+// Related header
 #include "../Mve/Opcode.h"
-
-// Third-party includes
-
-// stdlib
 
 namespace Falltergeist
 {

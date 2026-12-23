@@ -1,15 +1,13 @@
 #pragma once
 
-// Project includes
-#include "../Ini/Parser.h"
-#include "../Ini/Section.h"
-
-// Third-party includes
-
-// stdlib
+// C++ standard includes
 #include <map>
 #include <string>
 #include <vector>
+
+// Falltergeist includes
+#include "../Ini/Parser.h"
+#include "../Ini/Section.h"
 
 namespace Falltergeist
 {

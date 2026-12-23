@@ -1,11 +1,9 @@
-// Project includes
-#include "../Graphics/Rect.h"
-#include "../Graphics/Texture.h"
+// Related header
 #include "../UI/HiddenMask.h"
 
-// Third-party includes
-
-// stdlib
+// Falltergeist includes
+#include "../Graphics/Rect.h"
+#include "../Graphics/Texture.h"
 
 namespace Falltergeist
 {

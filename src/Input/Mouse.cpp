@@ -1,18 +1,18 @@
-// Project includes
+// Related header
+#include "../Input/Mouse.h"
+
+// C++ standard includes
+#include <memory>
+
+// Falltergeist includes
 #include "../Game/Game.h"
 #include "../Graphics/Renderer.h"
 #include "../Graphics/Texture.h"
-#include "../Input/Mouse.h"
 #include "../ResourceManager.h"
 #include "../Settings.h"
 #include "../UI/Animation.h"
 #include "../UI/AnimationQueue.h"
 #include "../UI/Image.h"
-
-// Third-party includes
-
-// stdlib
-#include <memory>
 
 namespace Falltergeist
 {

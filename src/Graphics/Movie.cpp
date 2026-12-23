@@ -1,13 +1,11 @@
-// Project includes
-#include "../Game/Game.h"
+// Related header
 #include "../Graphics/Movie.h"
+
+// Falltergeist includes
+#include "../Game/Game.h"
 #include "../Graphics/Renderer.h"
 #include "../Graphics/Shader.h"
 #include "../Graphics/VertexArray.h"
-
-// Third-party includes
-
-// stdlib
 
 namespace Falltergeist
 {

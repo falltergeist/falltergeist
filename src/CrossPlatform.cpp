@@ -1,24 +1,10 @@
-// Project includes
+// Related header
 #include "CrossPlatform.h"
-#include "Exception.h"
-#include "Logger.h"
 
-// Third-party includes
-#include <SDL.h>
-
-// stdlib
-#include <algorithm>
-#include <cerrno>
-#include <cstdlib>
-#include <cstring>
-#include <stdexcept>
-#include <cctype>
-#include <chrono>
-#include <filesystem>
-
+// C system headers
 #if defined(__unix__) || defined(__APPLE__)
-    #include <sys/param.h>
     #include <dirent.h>
+    #include <sys/param.h>
 #endif
 
 #if defined(__linux__)
@@ -43,9 +29,19 @@
     #include <mach/mach_time.h>
 #endif
 
-// Falltergeist includes
+// C++ standard includes
+#include <algorithm>
+#include <cctype>
+#include <cerrno>
+#include <cstdlib>
+#include <cstring>
+#include <filesystem>
+#include <iostream>
+#include <stdexcept>
 
-// Third party includes
+// Falltergeist includes
+#include "Exception.h"
+#include "Logger.h"
 
 namespace Falltergeist
 {

@@ -1,20 +1,18 @@
 #pragma once
 
-// Project includes
-#include "../Graphics/Color.h"
-#include "../Graphics/Font.h"
-#include "../Graphics/Renderer.h"
-#include "../Graphics/VertexBuffer.h"
-#include "../Graphics/VertexArray.h"
-#include "../Graphics/IndexBuffer.h"
-#include "../Graphics/Shader.h"
-
-// Third-party includes
-
-// stdlib
+// C++ standard includes
 #include <cstdint>
 #include <string>
 #include <vector>
+
+// Falltergeist includes
+#include "../Graphics/Color.h"
+#include "../Graphics/Font.h"
+#include "../Graphics/IndexBuffer.h"
+#include "../Graphics/Renderer.h"
+#include "../Graphics/Shader.h"
+#include "../Graphics/VertexArray.h"
+#include "../Graphics/VertexBuffer.h"
 
 namespace Falltergeist::Graphics {
     class TextArea final {

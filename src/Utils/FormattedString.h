@@ -1,12 +1,8 @@
 #pragma once
 
-// Project includes
-
-// Third-party includes
-
-// stdlib
-#include <string>
+// C++ standard includes
 #include <cstdarg>
+#include <string>
 
 namespace Falltergeist {
     namespace Utils {

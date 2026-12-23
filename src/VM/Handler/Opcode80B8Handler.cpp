@@ -1,13 +1,13 @@
-// Project includes
+// Related header
 #include "../../VM/Handler/Opcode80B8Handler.h"
+
+// C++ standard includes
+#include <string>
+
+// Falltergeist includes
 #include "../../Game/Game.h"
 #include "../../State/Location.h"
 #include "../../VM/Script.h"
-
-// Third-party includes
-
-// stdlib
-#include <string>
 
 namespace Falltergeist
 {

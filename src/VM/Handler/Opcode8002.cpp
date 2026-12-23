@@ -1,9 +1,5 @@
-// Project includes
+// Related header
 #include "../../VM/Handler/Opcode8002.h"
-
-// Third-party includes
-
-// stdlib
 
 namespace Falltergeist
 {

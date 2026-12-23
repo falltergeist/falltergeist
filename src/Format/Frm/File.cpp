@@ -1,13 +1,13 @@
-﻿// Project includes
-#include "../Enums.h"
-#include "../Dat/Stream.h"
+// Related header
 #include "../Frm/File.h"
-#include "../Pal/File.h"
 
-// Third-party includes
-
-// stdlib
+// C++ standard includes
 #include <algorithm>
+
+// Falltergeist includes
+#include "../Dat/Stream.h"
+#include "../Enums.h"
+#include "../Pal/File.h"
 
 namespace Falltergeist
 {

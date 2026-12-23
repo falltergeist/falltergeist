@@ -1,7 +1,12 @@
-// Project includes
+// Related header
 #include "../State/NewGame.h"
+
+// C++ standard includes
+#include <memory>
+#include <sstream>
+
+// Falltergeist includes
 #include "../Event/State.h"
-#include "../functions.h"
 #include "../Format/Bio/File.h"
 #include "../Game/DudeObject.h"
 #include "../Game/Game.h"
@@ -15,12 +20,7 @@
 #include "../UI/ImageButton.h"
 #include "../UI/ImageList.h"
 #include "../UI/TextArea.h"
-
-// Third-party includes
-
-// stdlib
-#include <memory>
-#include <sstream>
+#include "../functions.h"
 
 namespace Falltergeist
 {

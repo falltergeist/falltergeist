@@ -1,12 +1,9 @@
-// Project includes
+// Related header
 #include "../Game/MiscItemObject.h"
-#include "../UI/TextArea.h"
+
+// Falltergeist includes
 #include "../UI/TextArea.h"
 #include "../VM/Script.h"
-
-// Third-party includes
-
-// stdlib
 
 namespace Falltergeist
 {

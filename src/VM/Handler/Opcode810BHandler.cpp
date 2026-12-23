@@ -1,19 +1,17 @@
-// Project includes
+// Related header
 #include "../../VM/Handler/Opcode810BHandler.h"
+
+// Falltergeist includes
 #include "../../Game/DudeObject.h"
-#include "../../Game/Object.h"
-#include "../../Game/SceneryObject.h"
 #include "../../Game/ElevatorSceneryObject.h"
 #include "../../Game/Game.h"
-#include "../../State/Location.h"
-#include "../../PathFinding/HexagonGrid.h"
+#include "../../Game/Object.h"
+#include "../../Game/SceneryObject.h"
 #include "../../PathFinding/Hexagon.h"
+#include "../../PathFinding/HexagonGrid.h"
 #include "../../State/ElevatorDialog.h"
+#include "../../State/Location.h"
 #include "../../UI/ResourceManager.h"
-
-// Third-party includes
-
-// stdlib
 
 #define PID_ELEVATOR_STUB (33555725)
 

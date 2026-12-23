@@ -1,14 +1,14 @@
 #pragma once
 
-// Project includes
-#include "../Graphics/Movie.h"
-#include "../UI/Base.h"
+// C++ standard includes
+#include <ctime>
 
-// Third-party includes
+// Third party includes
 #include <SDL.h>
 
-// stdlib
-#include <ctime>
+// Falltergeist includes
+#include "../Graphics/Movie.h"
+#include "../UI/Base.h"
 
 namespace Falltergeist
 {

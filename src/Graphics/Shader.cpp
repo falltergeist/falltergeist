@@ -1,18 +1,18 @@
-// Project includes
-#include "../CrossPlatform.h"
-#include "../Exception.h"
-#include "../Game/Game.h"
-#include "../Graphics/Renderer.h"
-#include "../Graphics/GLCheck.h"
+// Related header
 #include "../Graphics/Shader.h"
-#include "../Graphics/ShaderFile.h"
-#include "../Logger.h"
 
-// Third-party includes
+// Third party includes
 #define GLM_FORCE_RADIANS
 #include <glm/gtc/type_ptr.hpp>
 
-// stdlib
+// Falltergeist includes
+#include "../CrossPlatform.h"
+#include "../Exception.h"
+#include "../Game/Game.h"
+#include "../Graphics/GLCheck.h"
+#include "../Graphics/Renderer.h"
+#include "../Graphics/ShaderFile.h"
+#include "../Logger.h"
 
 namespace Falltergeist
 {

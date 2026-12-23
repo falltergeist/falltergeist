@@ -1,9 +1,5 @@
-﻿// Project includes
+// Related header
 #include "../UI/Image.h"
-
-// Third-party includes
-
-// stdlib
 
 namespace Falltergeist
 {

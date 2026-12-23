@@ -1,16 +1,16 @@
-﻿// DISCLAIMER.
+// DISCLAIMER.
 // This code was taken from the ACMReader plugin of the GemRB project (http://gemrb.org)
 // and then adapted for Falltergeist. All credit goes to the original authors.
 // Link to the plugin: https://github.com/gemrb/gemrb/tree/8e759bc6874a80d4a8d73bf79603624465b3aeb0/gemrb/plugins/ACMReader
 
-// Project includes
-#include "../../Format/Dat/Stream.h"
+// Related header
 #include "../../Format/Acm/Unpacker.h"
 
-// Third-party includes
-
-// stdlib
+// C++ standard includes
 #include <cstdlib>
+
+// Falltergeist includes
+#include "../../Format/Dat/Stream.h"
 
 namespace Falltergeist
 {

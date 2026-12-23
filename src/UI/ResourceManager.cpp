@@ -1,11 +1,9 @@
-// Project includes
-#include "../Graphics/Sprite.h"
-#include "../UI/Image.h"
+// Related header
 #include "../UI/ResourceManager.h"
 
-// Third-party includes
-
-// stdlib
+// Falltergeist includes
+#include "../Graphics/Sprite.h"
+#include "../UI/Image.h"
 
 namespace Falltergeist
 {

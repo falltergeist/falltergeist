@@ -1,12 +1,10 @@
-// Project includes
+// Related header
 #include "../../VM/Handler/Opcode80C6Handler.h"
+
+// Falltergeist includes
 #include "../../Game/Game.h"
 #include "../../Game/Object.h"
 #include "../../VM/Script.h"
-
-// Third-party includes
-
-// stdlib
 
 namespace Falltergeist
 {

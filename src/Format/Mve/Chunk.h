@@ -1,13 +1,11 @@
 #pragma once
 
-// Project includes
-#include "../Mve/Opcode.h"
-
-// Third-party includes
-
-// stdlib
+// C++ standard includes
 #include <memory>
 #include <vector>
+
+// Falltergeist includes
+#include "../Mve/Opcode.h"
 
 namespace Falltergeist
 {

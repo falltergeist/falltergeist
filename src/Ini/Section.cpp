@@ -1,12 +1,12 @@
-// Project includes
-#include "../Exception.h"
+// Related header
 #include "../Ini/Section.h"
-#include "../Logger.h"
 
-// Third-party includes
-
-// stdlib
+// C++ standard includes
 #include <cmath>
+
+// Falltergeist includes
+#include "../Exception.h"
+#include "../Logger.h"
 
 namespace Falltergeist
 {

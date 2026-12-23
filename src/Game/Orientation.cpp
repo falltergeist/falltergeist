@@ -1,9 +1,5 @@
-// Project includes
+// Related header
 #include "../Game/Orientation.h"
-
-// Third-party includes
-
-// stdlib
 
 namespace Falltergeist
 {

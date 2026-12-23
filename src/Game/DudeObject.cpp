@@ -1,6 +1,12 @@
-// Project includes
-#include "../Format/Gcd/File.h"
+// Related header
 #include "../Game/DudeObject.h"
+
+// C++ standard includes
+#include <cmath>
+#include <functional>
+
+// Falltergeist includes
+#include "../Format/Gcd/File.h"
 #include "../Game/Game.h"
 #include "../Game/WeaponItemObject.h"
 #include "../ResourceManager.h"
@@ -8,12 +14,6 @@
 #include "../UI/Animation.h"
 #include "../UI/AnimationQueue.h"
 #include "../UI/TextArea.h"
-
-// Third-party includes
-
-// stdlib
-#include <cmath>
-#include <functional>
 
 namespace Falltergeist
 {

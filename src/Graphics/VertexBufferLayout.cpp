@@ -1,9 +1,5 @@
-// Project includes
+// Related header
 #include "../Graphics/VertexBufferLayout.h"
-
-// Third-party includes
-
-// stdlib
 
 namespace Falltergeist {
     namespace Graphics {

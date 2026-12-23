@@ -1,5 +1,10 @@
-// Project includes
+// Related header
 #include "../State/CursorDropdown.h"
+
+// C++ standard includes
+#include <memory>
+
+// Falltergeist includes
 #include "../Audio/Mixer.h"
 #include "../Exception.h"
 #include "../Game/CritterObject.h"
@@ -11,11 +16,6 @@
 #include "../State/Location.h"
 #include "../UI/HiddenMask.h"
 #include "../UI/PlayerPanel.h"
-
-// Third-party includes
-
-// stdlib
-#include <memory>
 
 namespace Falltergeist::State {
     using Point = Graphics::Point;

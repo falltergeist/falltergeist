@@ -1,11 +1,8 @@
 #pragma once
 
-// Project includes
-
-// Third-party includes
-
-// stdlib
-#include <list>
+// C++ standard includes
+#include <cstddef>
+#include <iterator>
 #include <memory>
 #include <vector>
 
@@ -18,11 +15,17 @@ namespace Falltergeist
          * Useful when class holds collection of unique_ptr's and you wan't to iterate over it from outside without exposing unique_ptr.
          */
         template <typename T, typename ContT, typename IterT>
-        class iterator_base_decorator : public std::iterator<std::forward_iterator_tag,T*>
+        class iterator_base_decorator
         {
             IterT _itr;
 
         public:
+            using iterator_category = std::forward_iterator_tag;
+            using value_type = T*;
+            using difference_type = std::ptrdiff_t;
+            using pointer = T**;
+            using reference = T*&;
+
             iterator_base_decorator<T, ContT, IterT>(IterT temp) : _itr(temp)
             {
             }

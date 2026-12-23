@@ -1,7 +1,14 @@
-// Project includes
+// Related header
 #include "../State/CritterInteract.h"
-#include "../Format/Lst/File.h"
+
+// C++ standard includes
+#include <cstdio>
+#include <memory>
+
+// Falltergeist includes
+#include "../Audio/Mixer.h"
 #include "../Format/Lip/File.h"
+#include "../Format/Lst/File.h"
 #include "../Game/CritterObject.h"
 #include "../Game/Game.h"
 #include "../Graphics/Renderer.h"
@@ -9,23 +16,16 @@
 #include "../LocationCamera.h"
 #include "../PathFinding/Hexagon.h"
 #include "../ResourceManager.h"
+#include "../State/CritterBarter.h"
 #include "../State/CritterDialog.h"
 #include "../State/CritterDialogReview.h"
-#include "../State/CritterBarter.h"
 #include "../State/CursorDropdown.h"
 #include "../State/Location.h"
-#include "../UI/Image.h"
 #include "../UI/Animation.h"
 #include "../UI/AnimationFrame.h"
 #include "../UI/AnimationQueue.h"
 #include "../UI/Factory/ImageButtonFactory.h"
-#include "../Audio/Mixer.h"
-
-// Third-party includes
-
-// stdlib
-#include <cstdio>
-#include <memory>
+#include "../UI/Image.h"
 
 namespace Falltergeist
 {

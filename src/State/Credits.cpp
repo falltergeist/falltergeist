@@ -1,9 +1,15 @@
-// Project includes
+// Related header
 #include "../State/Credits.h"
+
+// C++ standard includes
+#include <sstream>
+
+// Falltergeist includes
 #include "../CrossPlatform.h"
 #include "../Event/Keyboard.h"
 #include "../Event/Mouse.h"
 #include "../Event/State.h"
+#include "../Exception.h"
 #include "../Font.h"
 #include "../Game/Game.h"
 #include "../Graphics/Color.h"
@@ -11,12 +17,6 @@
 #include "../Input/Mouse.h"
 #include "../ResourceManager.h"
 #include "../UI/TextArea.h"
-#include "../Exception.h"
-
-// Third-party includes
-
-// stdlib
-#include <sstream>
 
 namespace Falltergeist
 {

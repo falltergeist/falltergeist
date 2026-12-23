@@ -1,17 +1,17 @@
-﻿// Project includes
+// Related header
+#include "../Graphics/Animation.h"
+
+// Third party includes
+#include <SDL_image.h>
+
+// Falltergeist includes
 #include "../Format/Frm/File.h"
 #include "../Game/Game.h"
 #include "../Graphics/AnimatedPalette.h"
-#include "../Graphics/Animation.h"
-#include "../Graphics/IndexBuffer.h"
 #include "../Graphics/GLCheck.h"
+#include "../Graphics/IndexBuffer.h"
 #include "../ResourceManager.h"
 #include "../State/Location.h"
-
-// Third-party includes
-#include <SDL_image.h>
-
-// stdlib
 
 namespace Falltergeist
 {

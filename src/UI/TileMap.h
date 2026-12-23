@@ -1,16 +1,14 @@
-﻿#pragma once
+#pragma once
 
-// Project includes
+// C++ standard includes
+#include <map>
+#include <memory>
+
+// Falltergeist includes
 #include "../Graphics/Point.h"
 #include "../Graphics/Rect.h"
 #include "../Graphics/Renderer.h"
 #include "../ILogger.h"
-
-// Third-party includes
-
-// stdlib
-#include <map>
-#include <memory>
 
 namespace Falltergeist
 {

@@ -1,13 +1,13 @@
-﻿// Project includes
+// Related header
+#include "../Graphics/Texture.h"
+
+// C++ standard includes
+#include <stdexcept>
+
+// Falltergeist includes
 #include "../Exception.h"
 #include "../Game/Game.h"
-#include "../Graphics/Texture.h"
 #include "../Graphics/GLCheck.h"
-
-// Third-party includes
-
-// stdlib
-#include <stdexcept>
 
 namespace Falltergeist {
     namespace Graphics {
@@ -79,11 +79,13 @@ namespace Falltergeist {
         }
 
         bool Texture::opaque(unsigned int x, unsigned int y) {
-            if (x >= _size.width() || y >= _size.height() || y * _size.width() + x >= _mask.size()) {
+            const auto width = static_cast<unsigned int>(_size.width());
+            const auto height = static_cast<unsigned int>(_size.height());
+            if (x >= width || y >= height || y * width + x >= _mask.size()) {
                 return false;
             }
 
-            return _mask.at(y * _size.width() + x);
+            return _mask.at(y * width + x);
         }
 
         void Texture::setMask(std::vector<bool> mask) {

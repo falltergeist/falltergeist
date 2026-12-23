@@ -1,14 +1,12 @@
 #pragma once
 
-// Project includes
-#include "../Graphics/Point.h"
-#include "../Graphics/Size.h"
-#include "../Graphics/Rectangle.h"
-
-// Third-party includes
-
-// stdlib
+// C++ standard includes
 #include <string>
+
+// Falltergeist includes
+#include "../Graphics/Point.h"
+#include "../Graphics/Rectangle.h"
+#include "../Graphics/Size.h"
 
 namespace Falltergeist {
     namespace Graphics {

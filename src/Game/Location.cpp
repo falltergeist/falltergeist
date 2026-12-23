@@ -1,5 +1,10 @@
-﻿// Project includes
+// Related header
 #include "../Game/Location.h"
+
+// C++ standard includes
+#include <cmath>
+
+// Falltergeist includes
 #include "../Format/Gam/File.h"
 #include "../Format/Map/File.h"
 #include "../Game/LocationElevation.h"
@@ -9,11 +14,6 @@
 #include "../UI/Tile.h"
 #include "../UI/TileMap.h"
 #include "../VM/Script.h"
-
-// Third-party includes
-
-// stdlib
-#include <cmath>
 
 namespace Falltergeist
 {

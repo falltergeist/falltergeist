@@ -1,11 +1,11 @@
-// Project includes
-#include "../Game/DoorSceneryObject.h"
+// Related header
 #include "../PathFinding/Hexagon.h"
 
-// Third-party includes
-
-// stdlib
+// C++ standard includes
 #include <cmath>
+
+// Falltergeist includes
+#include "../Game/DoorSceneryObject.h"
 
 namespace Falltergeist
 {

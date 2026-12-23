@@ -1,12 +1,10 @@
 #pragma once
 
-// Project includes
-#include "../Graphics/VertexBufferAttribute.h"
-
-// Third-party includes
-
-// stdlib
+// C++ standard includes
 #include <vector>
+
+// Falltergeist includes
+#include "../Graphics/VertexBufferAttribute.h"
 
 namespace Falltergeist {
     namespace Graphics {

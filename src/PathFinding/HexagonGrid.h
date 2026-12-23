@@ -1,14 +1,12 @@
 #pragma once
 
-// Project includes
-#include "../Base/Iterators.h"
-#include "../Graphics/Point.h"
-
-// Third-party includes
-
-// stdlib
+// C++ standard includes
 #include <array>
 #include <vector>
+
+// Falltergeist includes
+#include "../Base/Iterators.h"
+#include "../Graphics/Point.h"
 
 namespace Falltergeist
 {

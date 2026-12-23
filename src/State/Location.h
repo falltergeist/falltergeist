@@ -1,23 +1,21 @@
 #pragma once
 
-// Project includes
+// C++ standard includes
+#include <list>
+#include <memory>
+
+// Falltergeist includes
 #include "../Format/Map/File.h"
 #include "../Game/DudeObject.h"
+#include "../Game/LocationState/ScrollHandler.h"
 #include "../Game/Object.h"
 #include "../Game/Timer.h"
-#include "../Game/LocationState/ScrollHandler.h"
 #include "../Graphics/Lightmap.h"
 #include "../Input/Mouse.h"
 #include "../State/State.h"
+#include "../UI/IResourceManager.h"
 #include "../UI/ImageButton.h"
 #include "../UI/ScrollHitBox.h"
-#include "../UI/IResourceManager.h"
-
-// Third-party includes
-
-// stdlib
-#include <list>
-#include <memory>
 
 namespace Falltergeist
 {

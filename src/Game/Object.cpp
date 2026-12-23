@@ -1,22 +1,28 @@
-﻿// Project includes
+// Related header
+#include "../Game/Object.h"
+
+// C++ standard includes
+#include <cmath>
+#include <cstdio>
+#include <memory>
+
+// Falltergeist includes
 #include "../Exception.h"
 #include "../Format/Frm/File.h"
 #include "../Format/Msg/File.h"
 #include "../Format/Msg/Message.h"
-#include "../functions.h"
-#include "../Graphics/Rect.h"
-#include "../Graphics/Renderer.h"
 #include "../Game/CritterObject.h"
 #include "../Game/Defines.h"
 #include "../Game/DudeObject.h"
 #include "../Game/Game.h"
 #include "../Game/Helper/EggHelper.h"
-#include "../Game/Object.h"
 #include "../Graphics/ObjectUIFactory.h"
-#include "../PathFinding/HexagonGrid.h"
+#include "../Graphics/Rect.h"
+#include "../Graphics/Renderer.h"
 #include "../LocationCamera.h"
 #include "../Logger.h"
 #include "../PathFinding/Hexagon.h"
+#include "../PathFinding/HexagonGrid.h"
 #include "../ResourceManager.h"
 #include "../State/Location.h"
 #include "../UI/Animation.h"
@@ -24,13 +30,7 @@
 #include "../UI/Image.h"
 #include "../UI/TextArea.h"
 #include "../VM/Script.h"
-
-// Third-party includes
-
-// stdlib
-#include <cmath>
-#include <cstdio>
-#include <memory>
+#include "../functions.h"
 
 namespace Falltergeist
 {

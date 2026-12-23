@@ -1,30 +1,28 @@
-// Project includes
+// Related header
 #include "../State/ElevatorDialog.h"
-#include "../functions.h"
+
+// Falltergeist includes
+#include "../Audio/Mixer.h"
+#include "../Format/Enums.h"
+#include "../Format/Txt/MapsFile.h"
+#include "../Game/Elevator.h"
 #include "../Game/Game.h"
 #include "../Graphics/Renderer.h"
+#include "../Helpers/GameLocationHelper.h"
+#include "../Helpers/StateElevatorHelper.h"
+#include "../Helpers/StateLocationHelper.h"
 #include "../Input/Mouse.h"
+#include "../PathFinding/Hexagon.h"
 #include "../ResourceManager.h"
 #include "../State/Location.h"
 #include "../State/MainMenu.h"
+#include "../UI/ElevatorProgress.h"
 #include "../UI/Factory/ImageButtonFactory.h"
 #include "../UI/Image.h"
 #include "../UI/ImageButton.h"
 #include "../UI/PlayerPanel.h"
-#include "../UI/ElevatorProgress.h"
 #include "../UI/TextArea.h"
-#include "../Audio/Mixer.h"
-#include "../Format/Enums.h"
-#include "../Game/Elevator.h"
-#include "../Helpers/StateElevatorHelper.h"
-#include "../Helpers/GameLocationHelper.h"
-#include "../Helpers/StateLocationHelper.h"
-#include "../Format/Txt/MapsFile.h"
-#include "../PathFinding/Hexagon.h"
-
-// Third-party includes
-
-// stdlib
+#include "../functions.h"
 
 namespace Falltergeist
 {

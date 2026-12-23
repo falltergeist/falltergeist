@@ -1,13 +1,13 @@
-// Project includes
+// Related header
+#include "../Mve/File.h"
+
+// C++ standard includes
+#include <cstring>
+
+// Falltergeist includes
+#include "../../Exception.h"
 #include "../Dat/Stream.h"
 #include "../Mve/Chunk.h"
-#include "../Mve/File.h"
-#include "../../Exception.h"
-
-// Third-party includes
-
-// stdlib
-#include <cstring>
 
 namespace Falltergeist
 {

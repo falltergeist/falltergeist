@@ -1,4 +1,7 @@
-// Project includes
+// Related header
+#include "../Helpers/GameObjectHelper.h"
+
+// Falltergeist includes
 #include "../Exception.h"
 #include "../Format/Map/Object.h"
 #include "../Format/Map/Script.h"
@@ -9,17 +12,12 @@
 #include "../Game/ElevatorSceneryObject.h"
 #include "../Game/ExitMiscObject.h"
 #include "../Game/LadderSceneryObject.h"
-#include "../Game/StairsSceneryObject.h"
 #include "../Game/ObjectFactory.h"
 #include "../Game/SpatialObject.h"
-#include "../Helpers/GameObjectHelper.h"
+#include "../Game/StairsSceneryObject.h"
 #include "../Logger.h"
 #include "../ResourceManager.h"
 #include "../VM/Script.h"
-
-// Third-party includes
-
-// stdlib
 
 namespace Falltergeist
 {

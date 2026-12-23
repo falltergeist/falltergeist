@@ -1,9 +1,7 @@
-// Project includes
+// Related header
 #include "Logger.h"
 
-// Third-party includes
-
-// stdlib
+// C++ standard includes
 #include <sstream>
 
 namespace Falltergeist

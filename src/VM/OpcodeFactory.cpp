@@ -1,6 +1,13 @@
-// Project includes
+// Related header
 #include "../VM/OpcodeFactory.h"
+
+// C++ standard includes
+#include <memory>
+#include <sstream>
+
+// Falltergeist includes
 #include "../Exception.h"
+#include "../Game/Game.h"
 #include "../Logger.h"
 #include "../VM/Handler/Opcode8002.h"
 #include "../VM/Handler/Opcode8003.h"
@@ -29,7 +36,6 @@
 #include "../VM/Handler/Opcode8030Handler.h"
 #include "../VM/Handler/Opcode8031Handler.h"
 #include "../VM/Handler/Opcode8032Handler.h"
-#include "../VM/Handler/OpcodeComparisonHandler.h"
 #include "../VM/Handler/Opcode8039Handler.h"
 #include "../VM/Handler/Opcode803AHandler.h"
 #include "../VM/Handler/Opcode803BHandler.h"
@@ -179,16 +185,10 @@
 #include "../VM/Handler/Opcode8153Handler.h"
 #include "../VM/Handler/Opcode8154Handler.h"
 #include "../VM/Handler/Opcode9001Handler.h"
-#include "../VM/Handler/OpcodeC001Handler.h"
 #include "../VM/Handler/OpcodeA001Handler.h"
+#include "../VM/Handler/OpcodeC001Handler.h"
+#include "../VM/Handler/OpcodeComparisonHandler.h"
 #include "../VM/Script.h"
-#include "../Game/Game.h"
-
-// Third-party includes
-
-// stdlib
-#include <sstream>
-#include <memory>
 
 namespace Falltergeist
 {

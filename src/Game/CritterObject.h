@@ -1,13 +1,11 @@
 #pragma once
 
-// Project includes
+// C++ standard includes
+#include <vector>
+
+// Falltergeist includes
 #include "../Format/Enums.h"
 #include "../Game/Object.h"
-
-// Third-party includes
-
-// stdlib
-#include <vector>
 
 namespace Falltergeist
 {

@@ -1,15 +1,15 @@
-// Project includes
-#include "../Game/WallObject.h"
-#include "../PathFinding/Hexagon.h"
+// Related header
 #include "../PathFinding/HexagonGrid.h"
 
-// Third-party includes
-
-// stdlib
+// C++ standard includes
 #include <array>
 #include <cstdlib>
-#include <queue>
 #include <memory>
+#include <queue>
+
+// Falltergeist includes
+#include "../Game/WallObject.h"
+#include "../PathFinding/Hexagon.h"
 
 namespace Falltergeist
 {
@@ -116,8 +116,9 @@ namespace Falltergeist
         for (auto& hexagon : _hexagons)
         {
             auto hexPos = hexagon->position();
-            if (pos.x() >= hexPos.x() - Hexagon::HEX_WIDTH &&
-                pos.x() <  hexPos.x() + Hexagon::HEX_WIDTH &&
+            const int hexWidth = static_cast<int>(Hexagon::HEX_WIDTH);
+            if (pos.x() >= hexPos.x() - hexWidth &&
+                pos.x() <  hexPos.x() + hexWidth &&
                 pos.y() >= hexPos.y() - 8 &&
                 pos.y() <  hexPos.y() + 4)
             {
@@ -164,7 +165,7 @@ namespace Falltergeist
 
             std::array<Hexagon*, Hexagon::HEX_SIDES>& neighbor = current->neighbors();
             // look to each adjacent hex...
-            for (int i = 0; i < Hexagon::HEX_SIDES; i++)
+            for (unsigned int i = 0; i < Hexagon::HEX_SIDES; i++)
             {
                 // Does the hex exist?
                 if (neighbor[i] == nullptr) {
